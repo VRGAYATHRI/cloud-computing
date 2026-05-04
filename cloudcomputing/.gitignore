@@ -1,0 +1,20 @@
+# General
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Backend
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+backend/.env
+backend/venv/
+backend/env/
+backend/scratch/
